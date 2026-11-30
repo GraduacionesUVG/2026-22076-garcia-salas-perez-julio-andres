@@ -149,7 +149,7 @@ El [consentimiento firmado](docs/consentimiento_firmado.pdf) está incluido y se
 
 La demo narrada dura **4:09**, está en **1920 × 1080** y conserva los subtítulos en español. Se verificó su decodificación completa sin errores.
 
-El informe final proporcionado por el estudiante está incluido en `docs/informe_final.pdf`: 92 páginas, sin contraseña y conservado sin modificaciones.
+El informe final proporcionado por el estudiante está incluido en `docs/informe_final.pdf`: versión actualizada el 30 de noviembre de 2026, con las firmas de ambos examinadores visibles, 92 páginas, sin contraseña y conservada sin modificaciones.
 
 Los entregables están incorporados y la entrega se presentó mediante el [Pull Request #1 hacia GraduacionesUVG](https://github.com/GraduacionesUVG/2026-22076-garcia-salas-perez-julio-andres/pull/1), creado con `Hayser8` el 20 de noviembre de 2026 (Guatemala). Corresponde dar seguimiento hasta su aprobación e integración. La fecha y hora límite deben contrastarse con la comunicación de la universidad. Consultar el [checklist actualizado](docs/checklist-entrega.md).
 

@@ -65,3 +65,11 @@ SHA-256 del informe: `1cb8f431980ba96fecaa182f8d4e2d895b649931904e88a29c8ae10091
 Se actualizó el enlace del README y se retiró el informe de los documentos pendientes. Esta revisión no revalida académicamente el trabajo ni vuelve a ejecutar las pruebas históricas del servidor: solo incorpora el documento final y prepara su entrega. La aprobación e integración del Pull Request corresponden a la universidad; la fecha límite debe confirmarse con su comunicación oficial.
 
 Se creó el [Pull Request #1](https://github.com/GraduacionesUVG/2026-22076-garcia-salas-perez-julio-andres/pull/1) con `Hayser8`, desde el fork `Hayser8:main` hacia el repositorio asignado de `GraduacionesUVG:main`. Se verificó que quedó abierto para revisión, sin estado de borrador, el 20 de noviembre de 2026 (Guatemala). Los commits de esta publicación tienen a `Hayser8` como autor y committer, sin coautores.
+
+## Sustitución del informe firmado del 30 de noviembre de 2026
+
+Se sustituyó `docs/informe_final.pdf` por la nueva versión proporcionada por el estudiante, con las firmas de ambos examinadores visibles en la página de aprobación. Se conservó el archivo exactamente como fue entregado: **92 páginas**, **1,564,993 bytes**, sin cifrado ni contraseña. Se comprobó la renderización de las 92 páginas y se revisó visualmente la página de firmas. No se editaron el texto, las firmas ni la presentación del PDF.
+
+SHA-256 de la versión vigente: `117c1e203350dcb27bb0b8de1f63b3256e17204df6bb1c0ef0e166db6518d9d1`. El hash registrado en la sección del 20 de noviembre corresponde a la versión anterior.
+
+El PR #1 seguía abierto desde `Hayser8:main` al iniciar esta actualización. La sustitución se publica en esa misma rama para actualizar el PR existente, con `Hayser8` como autor y committer, sin coautores. El cambio se limita al informe y a su documentación; no modifica el backend ni requiere repetir las pruebas de la aplicación.
